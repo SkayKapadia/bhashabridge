@@ -29,7 +29,7 @@ A VS Code extension that translates explanations from AI coding assistants into 
 
 **Install:** search for **BhashaBridge** in the VS Code Extensions view, or run `ext install SunilKapadia.bhashabridge` from the Quick Open box (Ctrl+P / Cmd+P). Then run **BhashaBridge: Set Sarvam API Key** (or use GitHub Copilot) and press **Ctrl+Alt+Shift+T** on any AI answer.
 
-**Status:** 0.1.0 preview. Help is very welcome, especially from Gujarati, Marathi, and Hindi speakers, and from anyone who wants to [add their own language](docs/ADDING_A_LANGUAGE.md). See [Contributing](#contributing).
+**Status:** 0.2.0 preview. Help is very welcome, especially from Gujarati, Marathi, and Hindi speakers, and from anyone who wants to [add their own language](docs/ADDING_A_LANGUAGE.md). See [Contributing](#contributing).
 
 More detail: [the idea in simple words](docs/SIMPLE_EXPLANATION.md) · [technical overview](docs/TECHNICAL_OVERVIEW.md)
 

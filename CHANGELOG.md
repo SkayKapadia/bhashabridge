@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 (preview)
+
+- Two new languages: **Marathi** (`mr`) and **Hindi** (`hi`), alongside Gujarati. Pick one in the panel, or set `bhashabridge.defaultLanguage`. Thanks to Swapnali Dhotre (Marathi) and Mandeep Parmar (Hindi).
+- Glossary meanings in Marathi and Hindi appear only once a native speaker has reviewed them; until then the technical term stays in English. Hindi meanings are all still waiting for review, so Hindi translations keep more terms in English for now. Help reviewing is welcome: see `docs/GLOSSARY_REVIEW.md`.
+
 ## 0.1.3 (preview)
 
 - A word that appears in code only as a command-line flag (`--train`) is translated normally in sentences.
